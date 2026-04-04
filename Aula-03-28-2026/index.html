@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Abastecimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calculadora de Abastecimento</h1>
+        </header>
+
+        <main>
+            <section class="info-section">
+                <h2>Escolha o tipo de combustível</h2>
+                <ul class="precos-lista">
+                    <li><span class="combustivel-tipo">Gasolina:</span> <span class="preco">R$ 6,69</span></li>
+                    <li><span class="combustivel-tipo">Etanol:</span> <span class="preco">R$ 5,80</span></li>
+                    <li><span class="combustivel-tipo">Diesel:</span> <span class="preco">R$ 6,20</span></li>
+                </ul>
+            </section>
+
+            <section class="form-section">
+                <form id="formCombustivel">
+                    <div class="form-group">
+                        <label for="combustivel">Tipo de Combustível</label>
+                        <select name="combustivel" id="combustivel" required>
+                            <option value="">Selecione a opção</option>
+                            <option value="gasolina">Gasolina</option>
+                            <option value="etanol">Etanol</option>
+                            <option value="diesel">Diesel</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="litros">Quantidade (litros):</label>
+                        <input type="number" id="litros" step="0.1" min="0" placeholder="Ex: 50.5" required>
+                    </div>
+                </form>
+            </section>
+
+            <section class="resultado-section">
+                <h2>Resultado</h2>
+                <p id="resultado" class="resultado-valor">R$ 0,00</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Pressione Enter para manter os dados em tela</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

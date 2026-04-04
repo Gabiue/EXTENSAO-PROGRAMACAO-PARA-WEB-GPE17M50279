@@ -1,0 +1,287 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variáveis CSS - Identidade Visual Petrobras */
+:root {
+    /* Cores principais Petrobras */
+    --verde-petrobras: #008542;
+    --verde-escuro: #00552A;
+    --verde-claro: #E4F7E8;
+    --amarelo-petrobras: #FDC82F;
+    --amarelo-escuro: #E8AD02;
+    --amarelo-claro: #FEF1C7;
+
+    /* Cores neutras */
+    --branco: #FFFFFF;
+    --texto-escuro: #272833;
+    --cinza-claro: #F8F8F8;
+    --cinza-medio: #6b6c7e;
+
+    /* Sombras e bordas */
+    --sombra-suave: 0 2px 8px rgba(0, 85, 42, 0.1);
+    --sombra-media: 0 4px 16px rgba(0, 85, 42, 0.15);
+    --border-radius: 8px;
+    --border-radius-large: 16px;
+}
+
+/* Estilos gerais */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: var(--cinza-claro);
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--texto-escuro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: var(--branco);
+    max-width: 700px;
+    width: 100%;
+    border-radius: var(--border-radius-large);
+    box-shadow: var(--sombra-media);
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background: var(--verde-petrobras);
+    color: var(--branco);
+    padding: 40px 30px;
+    text-align: center;
+    position: relative;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: var(--amarelo-petrobras);
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Main content */
+main {
+    padding: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--verde-petrobras);
+    margin-bottom: 20px;
+    font-size: 1.375rem;
+    font-weight: 700;
+    border-left: 5px solid var(--amarelo-petrobras);
+    padding-left: 15px;
+}
+
+/* Lista de preços */
+.precos-lista {
+    list-style: none;
+    background: var(--verde-claro);
+    padding: 20px 25px;
+    border-radius: var(--border-radius);
+    border: 2px solid var(--verde-petrobras);
+}
+
+.precos-lista li {
+    padding: 14px 16px;
+    margin-bottom: 8px;
+    background: var(--branco);
+    border-radius: var(--border-radius);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease;
+    border-left: 4px solid var(--verde-petrobras);
+}
+
+.precos-lista li:last-child {
+    margin-bottom: 0;
+}
+
+.precos-lista li:hover {
+    transform: translateX(5px);
+    box-shadow: var(--sombra-suave);
+}
+
+.combustivel-tipo {
+    font-weight: 600;
+    color: var(--verde-escuro);
+    font-size: 1rem;
+}
+
+.preco {
+    font-weight: 700;
+    color: var(--amarelo-escuro);
+    font-size: 1.15rem;
+}
+
+/* Formulário */
+.form-section {
+    background: var(--branco);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    border: 1px solid #e0e0e0;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--verde-escuro);
+    font-size: 1rem;
+}
+
+select,
+input[type="number"] {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #d0d0d0;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background: var(--branco);
+    color: var(--texto-escuro);
+}
+
+select:focus,
+input[type="number"]:focus {
+    outline: none;
+    border-color: var(--verde-petrobras);
+    box-shadow: 0 0 0 3px rgba(0, 133, 66, 0.1);
+}
+
+select:hover,
+input[type="number"]:hover {
+    border-color: var(--verde-petrobras);
+}
+
+/* Resultado */
+.resultado-section {
+    background: var(--verde-petrobras);
+    padding: 35px 30px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: var(--sombra-suave);
+    position: relative;
+    overflow: hidden;
+}
+
+.resultado-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--amarelo-petrobras);
+}
+
+.resultado-section h2 {
+    color: var(--branco);
+    border-left: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.resultado-valor {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--amarelo-petrobras);
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+}
+
+/* Footer */
+footer {
+    background: var(--cinza-claro);
+    padding: 20px 30px;
+    text-align: center;
+    border-top: 3px solid var(--amarelo-petrobras);
+}
+
+footer p {
+    color: var(--cinza-medio);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    header {
+        padding: 30px 20px;
+    }
+
+    header h1 {
+        font-size: 1.625rem;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .resultado-valor {
+        font-size: 2.5rem;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.375rem;
+    }
+
+    .resultado-valor {
+        font-size: 2rem;
+    }
+
+    .precos-lista {
+        padding: 15px 18px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.1875rem;
+    }
+}
